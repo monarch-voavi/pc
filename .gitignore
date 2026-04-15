@@ -1,0 +1,31 @@
+# Залежності
+/node_modules
+
+# Папки збірки (продакшн)
+/dist
+/dist-ssr
+
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Файли змінних середовища (щоб випадково не злити ключі API та паролі)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Системні файли та файли редакторів коду
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
